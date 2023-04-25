@@ -3,6 +3,7 @@
 
 * RcppParallel
 * xml2
+* MASS - seems to compile but does not allow use when trying to install in webR
 
 
 ## igraph
@@ -10,3 +11,6 @@ Fails to compile.
 
 ## collapse
 Fails to compile with error about `libomp`.
+
+## PerformanceAnalytics
+Dependency `quadprog` fails to compile.
