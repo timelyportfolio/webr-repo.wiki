@@ -3,7 +3,7 @@
 
 * RcppParallel
 * xml2
-* MASS - seems to compile but does not allow use when trying to install in webR
+* MASS - now works with `4.3.0`
 
 
 ## igraph
